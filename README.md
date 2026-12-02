@@ -7,6 +7,7 @@ This repository collects English-language lecture notes and educational material
 Materials are organized in thematic folders containing lecture notes and complementary files.
 
 1. [[Analysis] Derivatives of Maps](%5BAnalysis%5D%20Derivatives%20of%20Maps/) — Fréchet differentiability, the Jacobian matrix, the chain rule, tensors, and differential operators.
+2. [[PDE] Flows, Conservation Laws, and Spectral Methods](%5BPDE%5D%20Flows%2C%20Conservation%20Laws%2C%20and%20Spectral%20Methods/) — Ten reconstructed exercises and worked solutions on transport, conservation laws, continuum kinematics, differential operators, characteristics, and spectral methods.
 
 ## About the author
 
