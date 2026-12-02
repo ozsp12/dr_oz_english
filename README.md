@@ -6,9 +6,7 @@ This repository collects English-language lecture notes and educational material
 
 Materials are organized in thematic folders containing lecture notes and complementary files.
 
-| Folder | Description |
-| --- | --- |
-| [Derivatives of Maps](%5BAnalysis%5D%20Derivatives%20of%20Maps/) | Fréchet differentiability, the Jacobian matrix, the chain rule, tensors, and differential operators. |
+1. [[Analysis] Derivatives of Maps](%5BAnalysis%5D%20Derivatives%20of%20Maps/) — Fréchet differentiability, the Jacobian matrix, the chain rule, tensors, and differential operators.
 
 ## About the author
 
